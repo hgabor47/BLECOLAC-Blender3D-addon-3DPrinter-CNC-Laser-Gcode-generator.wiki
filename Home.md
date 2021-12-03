@@ -1,5 +1,7 @@
 Welcome to the BLECOLAC-Blender3D-addon-3DPrinter-CNC-Laser-Gcode-generator wiki!
 
+Notes
+
 v0.97
 
 * Bezier scale problem. (before cutting, the beziers will be scale to 1.0)
