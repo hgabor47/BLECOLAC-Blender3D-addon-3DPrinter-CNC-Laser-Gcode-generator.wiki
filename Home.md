@@ -6,6 +6,10 @@
 
 ## Notes
 
+### v0.99
+
+* Blender3D 3.0 compatible
+
 ### v0.98
 
 * The Materialbox not needed for Laser cutting
