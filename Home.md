@@ -6,6 +6,12 @@
 
 ## Notes
 
+### v1.00
+
+* Laser cutting can process spline curves with modifiers!
+* Laser cutting parameters are simplified
+* No need materialbox for laser cutting
+
 ### v0.99
 
 * Blender3D 3.0 compatible
