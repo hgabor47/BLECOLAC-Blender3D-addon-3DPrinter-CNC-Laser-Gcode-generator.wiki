@@ -6,34 +6,34 @@
 
 ## Change log
 
-### v1.10
+### Version 1.10 - 7/1/2022
 
 * Built-in GCODE Viewer for fast checking for last generated GCODE
 
-### v1.00
+### Version 1.00
 
 * Laser cutting can use spline curves with modifiers!
 * Laser cutting parameters are simplified
 * No need materialbox for laser cutting
 
-### v0.99
+### version 0.99
 
 * Blender3D 3.0 compatible
 
-### v0.98
+### Version 0.98
 
 * The Materialbox not needed for Laser cutting
 * some small
 
-### v0.97
+### Version 0.97
 
 * Bezier scale problem. (before cutting, the beziers will be scale to 1.0)
 * MATERIAL template origin reposition for no negative values (because gcode switch off the negative moving check for deep carving, but if no consider for that then the printer can be overmove)
 * ... some small cosmetic
 
-### v0.94 
+### Version 0.94 
 The new feature: Direct 3D Printing from Blender 3D 
 
-### v0.92 
+### Version 0.92 
 The new feature: Laser image engraving
 
