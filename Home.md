@@ -6,6 +6,10 @@
 
 ## Notes
 
+### v1.10
+
+* Built-in GCODE Viewer for fast checking for last generated GCODE
+
 ### v1.00
 
 * Laser cutting can use spline curves with modifiers!
