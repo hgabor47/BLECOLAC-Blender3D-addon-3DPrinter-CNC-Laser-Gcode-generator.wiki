@@ -4,7 +4,7 @@
 
 [Videos](https://youtube.com/playlist?list=PLsr-1w2u44j1GSALEquPiCipzCwMYSo8_)
 
-## Notes
+## Change log
 
 ### v1.10
 
