@@ -16,7 +16,7 @@
 * Laser cutting parameters are simplified
 * No need materialbox for laser cutting
 
-### version 0.99
+### Version 0.99
 
 * Blender3D 3.0 compatible
 
