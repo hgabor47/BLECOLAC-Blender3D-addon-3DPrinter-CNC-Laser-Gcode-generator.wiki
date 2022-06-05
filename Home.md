@@ -6,6 +6,11 @@
 
 ## Change log
 
+
+### Version 1.11 - 5/6/2022
+
+* Linux and Windows compatible install ( bug fixed  #12 )
+
 ### Version 1.10 - 7/1/2022
 
 * Built-in GCODE Viewer for fast checking for last generated GCODE
